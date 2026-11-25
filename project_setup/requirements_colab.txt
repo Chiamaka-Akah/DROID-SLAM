@@ -1,0 +1,11 @@
+wheel==0.48.0
+tqdm==4.67.3
+evo==1.38.1
+scipy==1.16.3
+open3d==0.20.0
+gdown==5.2.2
+tensorboard==2.21.0
+opencv-python==5.0.0.93
+PyYAML==6.0.3
+ninja==1.13.2
+numpy==2.4.6

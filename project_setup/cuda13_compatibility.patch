@@ -1,0 +1,24 @@
+diff --git a/setup.py b/setup.py
+index 09c8650..b79523f 100644
+--- a/setup.py
++++ b/setup.py
+@@ -24,9 +24,6 @@ setup(
+             extra_compile_args={
+                 'cxx': ['-O2'], 
+                 'nvcc': ['-O2',
+-                    '-gencode=arch=compute_60,code=sm_60', 
+-                    '-gencode=arch=compute_61,code=sm_61', 
+-                    '-gencode=arch=compute_70,code=sm_70', 
+                     '-gencode=arch=compute_75,code=sm_75',
+                     '-gencode=arch=compute_75,code=compute_75',
+                     
+@@ -45,9 +42,6 @@ setup(
+             extra_compile_args={
+                 'cxx': ['-O2'], 
+                 'nvcc': ['-O2',
+-                    '-gencode=arch=compute_60,code=sm_60', 
+-                    '-gencode=arch=compute_61,code=sm_61', 
+-                    '-gencode=arch=compute_70,code=sm_70', 
+                     '-gencode=arch=compute_75,code=sm_75',
+                     '-gencode=arch=compute_75,code=compute_75',
+                     
