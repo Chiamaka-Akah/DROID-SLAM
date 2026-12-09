@@ -17,6 +17,26 @@ are the next step (see the end of this page).
 - The dataset's own ground truth uses AprilTags seen only at the start and the end of each floor, so it gives an
   end-point error, not a per-frame trajectory. That is why we built a lidar reference (section 2).
 
+## The ground-truth problem
+
+NUFR-M3F has no per-frame ground-truth trajectory for this sequence, so the usual ATE against ground truth (as for
+EuRoC and TUM) cannot be computed directly.
+
+- The paper's ground truth is fiducial-marker based: an AprilTag sheet near the elevator is seen only during the
+  first ~1 s and the last ~13 s of the floor. The paper aligns each method at the start with the tag pose and reports
+  only the position error at the end (loop closure disabled). This gives one number per run, not an error along the
+  trajectory.
+- The tag size and the exact evaluation script are not published, and the released data contains no ground-truth
+  poses, so even this end-point number is not directly reproducible.
+- LEGO-LOAM lidar odometry is used in the paper only as a qualitative pseudo ground truth (for the approximate
+  trajectory lengths); those trajectories are not released either.
+- The dataset gives no lidar-camera extrinsics (no `/tf_static` in the bags, only the camera Kalibr file), so a
+  lidar trajectory cannot be turned into a camera trajectory exactly.
+
+Our workaround: build our own lidar reference (section 2) and evaluate camera trajectories against it with an
+alignment that also fits the constant lidar-to-camera lever arm. This is a reference, not survey-grade ground truth:
+its own error (a few cm of jitter, drift corrected by a single loop edge) sets a floor on the errors we can measure.
+
 ## 1. Monocular DROID-SLAM on cam1 (full sequence)
 
 Official `demo.py` flow with its default parameters (stride 3); cam1 intrinsics and radtan distortion from the
