@@ -18,7 +18,7 @@ root path where needed. They are kept here so that the team can read exactly how
 |---|---|
 | `scripts/` | build, run, evaluation and figure scripts; file names start with the experiment ID (table below) |
 | `tools/droid_probe/` | read-only recorder for intermediate variables (features, correlation, flow revisions, BA before/after), with unit tests |
-| `configs/` | camera calibration used for TUM fr1 (same values as the official `evaluation_scripts/test_tum.py`) |
+| `configs/` | camera calibration used for TUM fr1 (same values as the official `evaluation_scripts/test_tum.py`) and for NUFR-M3F ISEC cam1 (from the dataset's Kalibr file) |
 
 ## Main entry points
 
@@ -55,4 +55,8 @@ root path where needed. They are kept here so that the team can read exactly how
 | T-014 | mapping video: the map revealed keyframe by keyframe, then an orbit |
 | T-015 | recorder on the TUM demo: error along the trajectory, global BA, depth against Kinect |
 | T-016 - T-018 | error sources: error and 1 s drift over time, the camera frame and image / motion cues at each error peak |
+| T-021 | NUFR-M3F ISEC 1st floor: download from the dataset's Google Drive and check the bags |
+| T-022, T-024 | NUFR monocular trial runs (`demo.py` flow) on part of cam1; Windows commit-memory logging |
+| T-025 | NUFR: extract cam1 from the 5 bags, monocular `demo.py` run on the full sequence |
+| T-027 | NUFR: lidar reference trajectory with KISS-ICP, one loop-closure edge and an open3d pose graph |
 | `ppt_*.py` | figures for the feature-extraction and correlation slides |

@@ -1,4 +1,4 @@
-# Our results: EuRoC and TUM RGB-D
+# Our results: EuRoC, TUM RGB-D and NUFR-M3F
 
 Results of the official DROID-SLAM code and pretrained weights (commit `2dfd39f`, unchanged algorithm and parameters)
 on one Windows laptop GPU (RTX 5070 Ti Laptop, 12 GB). The build setup is in `project_setup/windows/`, the scripts
@@ -10,6 +10,7 @@ that produced these files are in `reproduction/`.
 |---|---|---|---|---|---|---|
 | EuRoC, monocular | 11 (x 3 runs) | 33 / 33 | 0.0222 m (mean of medians) | 0.022 m | 106-282 s | 10.4 GB |
 | TUM fr3/long_office_household (demo) | 1 | 2 / 2 | 0.012 m (all 862 input frames) | - | 78.6 s for an 87 s video | 8.1 GB |
+| NUFR-M3F ISEC 1st floor, cam1 (demo) | 1 | 1 / 1 | not yet (lidar reference ready, see `nufr_isec_1st_floor/`) | - | 76.8 s for a 127.5 s video | 4946 MiB |
 
 - EuRoC monocular matches the paper: mean ATE 0.0222 m vs. 0.022 m; repeat runs differ by at most 0.2 mm.
 - On V1_01_easy, ATE drops from 0.197 m (initial guess) to 0.074 m after local BA and to 0.036 m after the first
@@ -30,6 +31,7 @@ that produced these files are in `reproduction/`.
 | `tum/trajectories/` | fr3 office top view against ground truth; `tum_format/`: the estimated trajectory |
 | `tum/videos/` | mapping video (26 s, H.264) and a 4-frame preview |
 | `tum/tum_demo_runs.csv` | every TUM demo run: ATE, frames, keyframes, run time, peak GPU memory |
+| `nufr_isec_1st_floor/` | NUFR-M3F ISEC 1st floor: monocular cam1 run, lidar reference trajectory, plan for the stereo run (own README) |
 
 ## Trajectory format
 
@@ -42,6 +44,7 @@ Ground truth is not included here; it comes with the datasets.
 
 - EuRoC MAV: https://projects.asl.ethz.ch/datasets/doku.php?id=kmavvisualinertialdatasets
 - TUM RGB-D: https://vision.in.tum.de/data/datasets/rgbd-dataset
+- NUFR-M3F: https://arxiv.org/abs/2306.08522
 
 The images shown in the figures and the video come from these two datasets; their use is subject to the licence
 given on each dataset's page.
