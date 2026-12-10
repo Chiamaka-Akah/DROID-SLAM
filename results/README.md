@@ -10,7 +10,8 @@ that produced these files are in `reproduction/`.
 |---|---|---|---|---|---|---|
 | EuRoC, monocular | 11 (x 3 runs) | 33 / 33 | 0.0222 m (mean of medians) | 0.022 m | 106-282 s | 10.4 GB |
 | TUM fr3/long_office_household (demo) | 1 | 2 / 2 | 0.012 m (all 862 input frames) | - | 78.6 s for an 87 s video | 8.1 GB |
-| NUFR-M3F ISEC 1st floor, cam1 (demo) | 1 | 1 / 1 | not yet (lidar reference ready, see `nufr_isec_1st_floor/`) | - | 76.8 s for a 127.5 s video | 4946 MiB |
+| NUFR-M3F ISEC 1st floor, stereo cam1 + cam3, loop closure off | 1 | 1 / 1 | end-point error 0.168 m (0.26 % of the 65 m loop; not ATE, see `nufr_isec_1st_floor/`) | - | 235 s for a 127.5 s video | 7222 MiB |
+| NUFR-M3F ISEC 1st floor, monocular cam1, loop closure off | 1 | 2 / 2 | end-point error 1.35 m (2.07 % of the loop) | - | 170 s for a 127.5 s video | 8550 MiB |
 
 - EuRoC monocular matches the paper: mean ATE 0.0222 m vs. 0.022 m; repeat runs differ by at most 0.2 mm.
 - On V1_01_easy, ATE drops from 0.197 m (initial guess) to 0.074 m after local BA and to 0.036 m after the first
@@ -19,6 +20,10 @@ that produced these files are in `reproduction/`.
 - On the TUM office video, the three largest 1 s drift peaks after initialization all happen while the camera turns
   about 2x faster than its average, two of them with strong motion blur. Over the whole video the correlation between
   drift and these cues is weak (|rho| <= 0.28), so they are likely contributors, not proven causes.
+- NUFR-M3F has ground truth only at the start and end of the loop (an AprilTag board), so its metric is the end-point
+  error after aligning at the start. This only measures drift when loop closure is off. DROID closes loops implicitly:
+  its final global BAs connect the last keyframes to the first ones. With those edges removed, stereo ends 0.168 m off
+  and monocular 1.35 m off. Monocular is about 8x worse because its scale drifts by about 7 % along the loop.
 
 ## Folders
 
@@ -31,14 +36,15 @@ that produced these files are in `reproduction/`.
 | `tum/trajectories/` | fr3 office top view against ground truth; `tum_format/`: the estimated trajectory |
 | `tum/videos/` | mapping video (26 s, H.264) and a 4-frame preview |
 | `tum/tum_demo_runs.csv` | every TUM demo run: ATE, frames, keyframes, run time, peak GPU memory |
-| `nufr_isec_1st_floor/` | NUFR-M3F ISEC 1st floor: monocular cam1 run, lidar reference trajectory, plan for the stereo run (own README) |
+| `nufr_isec_1st_floor/` | NUFR-M3F ISEC 1st floor with loop closure off, stereo and monocular: end-point errors, AprilTag ground truth, trajectories, mono vs stereo figures, mapping videos (own README) |
 
 ## Trajectory format
 
 The `.tum` files are in TUM format, one pose per line: `timestamp tx ty tz qx qy qz qw` (camera-to-world).
 ATE is computed with evo APE on the translation part after a
 Sim(3) alignment (`align=True, correct_scale=True`), as in the official `evaluation_scripts/test_euroc.py`.
-Ground truth is not included here; it comes with the datasets.
+Ground truth for EuRoC and TUM is not included here; it comes with the datasets. For NUFR-M3F the dataset releases
+no ground-truth poses, so we built our own from the AprilTag board (`nufr_isec_1st_floor/ground_truth/`).
 
 ## Datasets
 
@@ -46,5 +52,5 @@ Ground truth is not included here; it comes with the datasets.
 - TUM RGB-D: https://vision.in.tum.de/data/datasets/rgbd-dataset
 - NUFR-M3F: https://arxiv.org/abs/2306.08522
 
-The images shown in the figures and the video come from these two datasets; their use is subject to the licence
+The images shown in the figures and the videos come from these datasets; their use is subject to the licence
 given on each dataset's page.
