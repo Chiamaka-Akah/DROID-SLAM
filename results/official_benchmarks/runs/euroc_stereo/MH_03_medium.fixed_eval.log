@@ -1,0 +1,12 @@
+# stamp-fixed evaluation of MH_03_medium: 2700 cam0 frames, 2700 paired with cam1 and tracked (DROID-SLAM not rerun; same trajectory as MH_03_medium.log)
+APE w.r.t. translation part (m)
+(with Sim(3) Umeyama alignment)
+
+       max	0.102164
+      mean	0.018111
+    median	0.015136
+       min	0.001500
+      rmse	0.021670
+       sse	1.235496
+       std	0.011899
+

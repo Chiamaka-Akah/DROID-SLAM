@@ -1,0 +1,11 @@
+sequence,ours_ate_m,paper_ate_m,diff_m,ratio
+rgbd_dataset_freiburg1_360,0.0697,0.111,-0.0413,0.63
+rgbd_dataset_freiburg1_desk,0.0164,0.018,-0.0016,0.91
+rgbd_dataset_freiburg1_desk2,0.0264,0.042,-0.0156,0.63
+rgbd_dataset_freiburg1_floor,0.0214,0.021,0.0004,1.02
+rgbd_dataset_freiburg1_plant,0.0137,0.016,-0.0023,0.85
+rgbd_dataset_freiburg1_room,0.0496,0.049,0.0006,1.01
+rgbd_dataset_freiburg1_rpy,0.0216,0.026,-0.0044,0.83
+rgbd_dataset_freiburg1_teddy,0.0344,0.048,-0.0136,0.72
+rgbd_dataset_freiburg1_xyz,0.0104,0.012,-0.0016,0.87
+avg,0.0293,0.038,-0.0087,0.77

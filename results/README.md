@@ -1,8 +1,9 @@
-# Our results: EuRoC, TUM RGB-D and NUFR-M3F
+# Our results: EuRoC, TUM RGB-D, NUFR-M3F and the official benchmarks
 
-Results of the official DROID-SLAM code and pretrained weights (commit `2dfd39f`, unchanged algorithm and parameters)
-on one Windows laptop GPU (RTX 5070 Ti Laptop, 12 GB). The build setup is in `project_setup/windows/`, the scripts
-that produced these files are in `reproduction/`.
+Results of the official DROID-SLAM code and pretrained weights (commit `2dfd39f`, unchanged algorithm and parameters).
+The main numbers below come from one Windows laptop GPU (RTX 5070 Ti Laptop, 12 GB). The build setup is in
+`project_setup/windows/`, the scripts that produced these files are in `reproduction/`. The full official benchmark
+run on a server GPU is summarized in its own section below.
 
 ## Main numbers
 
@@ -25,6 +26,23 @@ that produced these files are in `reproduction/`.
   its final global BAs connect the last keyframes to the first ones. With those edges removed, stereo ends 0.168 m off
   and monocular 1.35 m off. Monocular is about 8x worse because its scale drifts by about 7 % along the loop.
 
+## Official benchmarks (server, RTX 3090)
+
+All 113 sequences of the official evaluation (TUM fr1, EuRoC stereo, TartanAir test, ETH3D-SLAM train), run with the
+official scripts. Details, figures and raw outputs are in `official_benchmarks/`.
+
+| Benchmark | Ours | Paper |
+|---|---|---|
+| TUM fr1, monocular, mean ATE (9 sequences) | 0.029 m | 0.038 m |
+| EuRoC, stereo, mean ATE (11 sequences) | 0.022 m | 0.024 m |
+| TartanAir test, monocular Hard, mean ATE (MH000-MH007) | 0.134 m | 0.24 m |
+| ETH3D-SLAM train, AUC@8cm (55 sequences) | 356.14 | 340.42 |
+
+- The EuRoC stereo number uses a fix for a timestamp bug in the official evaluation script; the unfixed script
+  gives 0.030 m.
+- 10 of 113 runs fail (ATE above 2 % of the path length), all on ETH3D: the 6 dark sequences, kidnap_1,
+  einstein_flashlight, and two einstein_global_light_changes sequences.
+
 ## Folders
 
 | Folder | Content |
@@ -37,6 +55,7 @@ that produced these files are in `reproduction/`.
 | `tum/videos/` | mapping video (26 s, H.264) and a 4-frame preview |
 | `tum/tum_demo_runs.csv` | every TUM demo run: ATE, frames, keyframes, run time, peak GPU memory |
 | `nufr_isec_1st_floor/` | NUFR-M3F ISEC 1st floor with loop closure off, stereo and monocular: end-point errors, AprilTag ground truth, trajectories, mono vs stereo figures, mapping videos (own README) |
+| `official_benchmarks/` | server run of the official evaluation on 113 sequences: comparison with the paper, failure and error-spike figures, raw outputs, the EuRoC evaluation fix (own README) |
 
 ## Trajectory format
 
