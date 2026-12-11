@@ -5,8 +5,6 @@ We ran the official DROID-SLAM code, the official `droid.pth` weights and the of
 - per-frame error curves with error-spike frames;
 - all raw outputs.
 
-`README_zh.md` is the original Chinese version of this file, with the same content.
-
 ## Results vs the paper
 
 The per-sequence tables are in `tables/comparison.md`.
@@ -148,7 +146,6 @@ After the fix the numbers are close to the paper. The unfixed outputs of the off
 
 ```
 README.md                       this file
-README_zh.md                    original Chinese version of this file
 tables/
   comparison.md                 all comparisons with the paper (start here)
   comparison_tum.csv            TUM fr1 mono, ours / paper per sequence
