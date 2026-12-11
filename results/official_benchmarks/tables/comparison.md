@@ -1,12 +1,12 @@
-# DROID-SLAM 复现结果与论文对照
+# DROID-SLAM reproduction vs the paper
 
-每个序列只跑 1 次（官方脚本、官方权重、DROID_SEED=0）。DROID-SLAM 在相同输入下有运行间差异（einstein_1 两次 ATE 4.854 / 4.912 mm，约 ±1%），单次结果和论文差几个毫米不代表实现有问题。
+Each sequence ran once (official scripts, official weights, DROID_SEED=0). DROID-SLAM varies from run to run on the same input (einstein_1: ATE 4.854 / 4.912 mm over two runs, about ±1%), so a single run that differs from the paper by a few millimetres does not mean the implementation is wrong.
 
 ## TUM-RGBD fr1 (monocular)
 
-指标：ATE RMSE [m], Sim(3) alignment；论文数值出处：paper Table 4。
+Metric: ATE RMSE [m], Sim(3) alignment; paper values from: paper Table 4.
 
-| 序列 | 本次 ATE [m] | 论文 ATE [m] | 差 [m] | 本次/论文 |
+| Sequence | Ours ATE [m] | Paper ATE [m] | Diff [m] | Ours / paper |
 |---|---|---|---|---|
 | rgbd_dataset_freiburg1_360 | 0.0697 | 0.111 | -0.0413 | 0.63 |
 | rgbd_dataset_freiburg1_desk | 0.0164 | 0.018 | -0.0016 | 0.91 |
@@ -17,13 +17,13 @@
 | rgbd_dataset_freiburg1_rpy | 0.0216 | 0.026 | -0.0044 | 0.83 |
 | rgbd_dataset_freiburg1_teddy | 0.0344 | 0.048 | -0.0136 | 0.72 |
 | rgbd_dataset_freiburg1_xyz | 0.0104 | 0.012 | -0.0016 | 0.87 |
-| **平均** | **0.0293** | **0.038** | -0.0087 | 0.77 |
+| **Mean** | **0.0293** | **0.038** | -0.0087 | 0.77 |
 
 ## EuRoC (stereo, timestamp bug fixed)
 
-指标：ATE RMSE [m], Sim(3) alignment；论文数值出处：supplementary Table 1。
+Metric: ATE RMSE [m], Sim(3) alignment; paper values from: supplementary Table 1.
 
-| 序列 | 本次 ATE [m] | 论文 ATE [m] | 差 [m] | 本次/论文 |
+| Sequence | Ours ATE [m] | Paper ATE [m] | Diff [m] | Ours / paper |
 |---|---|---|---|---|
 | MH_01_easy | 0.0124 | 0.015 | -0.0026 | 0.83 |
 | MH_02_easy | 0.0118 | 0.013 | -0.0012 | 0.91 |
@@ -36,19 +36,19 @@
 | V2_01_easy | 0.0180 | 0.018 | +0.0000 | 1.00 |
 | V2_02_medium | 0.0095 | 0.015 | -0.0055 | 0.63 |
 | V2_03_difficult | 0.0147 | 0.017 | -0.0023 | 0.86 |
-| **平均** | **0.0217** | **0.024** | -0.0023 | 0.91 |
+| **Mean** | **0.0217** | **0.024** | -0.0023 | 0.91 |
 
-EuRoC 数值来自修复时间戳 bug 后的评测（SLAM 没有重跑，轨迹不变，见 README 第 6 节）。官方 test_euroc.py 双目模式会跳过没有 cam1 的 cam0 帧，却仍用全部 cam0 帧的时间戳给位姿打标签，第一帧 cam0 没有 cam1 的序列里所有位姿都早了 1 帧（50 ms）。受影响的序列，官方脚本原始输出 → 修复后：
-- MH_04_difficult：0.0927 → 0.0428 m（论文 0.048）
-- V2_03_difficult：0.0550 → 0.0147 m（论文 0.017）
+The EuRoC values come from the evaluation with the timestamp bug fixed (SLAM was not rerun and the trajectories are unchanged; see "Fix to the official EuRoC stereo evaluation" in the README). In stereo mode, the official test_euroc.py skips cam0 frames that have no cam1 file but still stamps the poses with the timestamps of all cam0 frames. In a sequence whose first cam0 frame has no cam1 file, every pose is therefore 1 frame (50 ms) early. Affected sequences, official script output → fixed:
+- MH_04_difficult: 0.0927 → 0.0428 m (paper 0.048)
+- V2_03_difficult: 0.0550 → 0.0147 m (paper 0.017)
 
-其余序列每帧都有 cam1 配对，修复前后数值相同。逐条对照见 euroc_stamp_fix.csv。
+The other sequences have a cam1 partner for every frame and give the same values before and after the fix. Per-sequence values: euroc_stamp_fix.csv.
 
 ## TartanAir test, monocular, Hard (MH000-MH007)
 
-指标：ATE [m], tartanair_tools, Sim(3) alignment；论文数值出处：paper Table 1。
+Metric: ATE [m], tartanair_tools, Sim(3) alignment; paper values from: paper Table 1.
 
-| 序列 | 本次 ATE [m] | 论文 ATE [m] | 差 [m] | 本次/论文 |
+| Sequence | Ours ATE [m] | Paper ATE [m] | Diff [m] | Ours / paper |
 |---|---|---|---|---|
 | MH000 | 0.0668 | 0.080 | -0.0132 | 0.84 |
 | MH001 | 0.0329 | 0.050 | -0.0171 | 0.66 |
@@ -58,13 +58,13 @@ EuRoC 数值来自修复时间戳 bug 后的评测（SLAM 没有重跑，轨迹�
 | MH005 | 0.5835 | 1.310 | -0.7265 | 0.45 |
 | MH006 | 0.2803 | 0.300 | -0.0197 | 0.93 |
 | MH007 | 0.0544 | 0.070 | -0.0156 | 0.78 |
-| **平均** | **0.1342** | **0.240** | -0.1058 | 0.56 |
+| **Mean** | **0.1342** | **0.240** | -0.1058 | 0.56 |
 
-## TartanAir 测试集 单目（16 条）
+## TartanAir test, monocular (16 sequences)
 
-论文只给了整体竞赛分数（Table 2）；单目 Hard 子集另有逐序列 ATE（上表）。Easy 子集和双目没有论文逐序列数值。
+The paper gives only the overall competition score (Table 2); the monocular Hard subset also has per-sequence ATE (table above). The Easy subset and stereo have no per-sequence values in the paper.
 
-| 序列 | ATE [m] | 段误差 rot [deg/m] | 段误差 trans [m/m] | 竞赛分数 E_rot+7·E_trans |
+| Sequence | ATE [m] | Segment error rot [deg/m] | Segment error trans [m/m] | Competition score E_rot+7·E_trans |
 |---|---|---|---|---|
 | ME000 | 0.3254 | 0.0127 | 0.0112 | 0.0908 |
 | ME001 | 0.0424 | 0.0057 | 0.0024 | 0.0221 |
@@ -82,15 +82,15 @@ EuRoC 数值来自修复时间戳 bug 后的评测（SLAM 没有重跑，轨迹�
 | MH005 | 0.5835 | 0.0140 | 0.0139 | 0.1112 |
 | MH006 | 0.2803 | 0.0149 | 0.0159 | 0.1263 |
 | MH007 | 0.0544 | 0.0068 | 0.0029 | 0.0273 |
-| **平均** | **0.2434** | | | **0.0778**（论文 0.129） |
+| **Mean** | **0.2434** | | | **0.0778** (paper 0.129) |
 
-竞赛分数：AIcrowd 页面写明 E = E_rot + β·E_trans，β = 7，段长 {5, 10, ..., 40} m，单目先做全局尺度对齐；页面没写单位和平均方式。这里用官方 tartanair_tools 的 kitti_score（rot 单位 deg/m，trans 单位 m/m，官方测试脚本已打印）按公式合成后对 16 条取平均，所以和论文 Table 2 只能粗略比较。
+Competition score: the AIcrowd page defines E = E_rot + β·E_trans with β = 7 and segment lengths {5, 10, ..., 40} m, with a global scale alignment first for monocular; it does not give the units or how the average is taken. Here the score is built with this formula from the kitti_score of the official tartanair_tools (rot in deg/m, trans in m/m, already printed by the official test script) and averaged over the 16 sequences, so it compares only roughly with paper Table 2.
 
-## TartanAir 测试集 双目（16 条）
+## TartanAir test, stereo (16 sequences)
 
-论文只给了整体竞赛分数（Table 2）；单目 Hard 子集另有逐序列 ATE（上表）。Easy 子集和双目没有论文逐序列数值。
+The paper gives only the overall competition score (Table 2); the monocular Hard subset also has per-sequence ATE (table above). The Easy subset and stereo have no per-sequence values in the paper.
 
-| 序列 | ATE [m] | 段误差 rot [deg/m] | 段误差 trans [m/m] | 竞赛分数 E_rot+7·E_trans |
+| Sequence | ATE [m] | Segment error rot [deg/m] | Segment error trans [m/m] | Competition score E_rot+7·E_trans |
 |---|---|---|---|---|
 | SE000 | 0.0222 | 0.0054 | 0.0011 | 0.0130 |
 | SE001 | 0.0589 | 0.0046 | 0.0033 | 0.0279 |
@@ -108,19 +108,19 @@ EuRoC 数值来自修复时间戳 bug 后的评测（SLAM 没有重跑，轨迹�
 | SH005 | 0.1070 | 0.0163 | 0.0032 | 0.0386 |
 | SH006 | 0.0362 | 0.0112 | 0.0022 | 0.0267 |
 | SH007 | 0.0082 | 0.0095 | 0.0010 | 0.0164 |
-| **平均** | **0.0774** | | | **0.0379**（论文 0.047） |
+| **Mean** | **0.0774** | | | **0.0379** (paper 0.047) |
 
-竞赛分数：AIcrowd 页面写明 E = E_rot + β·E_trans，β = 7，段长 {5, 10, ..., 40} m，单目先做全局尺度对齐；页面没写单位和平均方式。这里用官方 tartanair_tools 的 kitti_score（rot 单位 deg/m，trans 单位 m/m，官方测试脚本已打印）按公式合成后对 16 条取平均，所以和论文 Table 2 只能粗略比较。
+Competition score: the AIcrowd page defines E = E_rot + β·E_trans with β = 7 and segment lengths {5, 10, ..., 40} m, with a global scale alignment first for monocular; it does not give the units or how the average is taken. Here the score is built with this formula from the kitti_score of the official tartanair_tools (rot in deg/m, trans in m/m, already printed by the official test script) and averaged over the 16 sequences, so it compares only roughly with paper Table 2.
 
-## ETH3D-SLAM（RGB-D，训练集）
+## ETH3D-SLAM (RGB-D, train)
 
-指标：ETH3D 官方 AUC = Σ_序列 max(0, 阈值 − ATE[cm])，ATE 用 SE(3) 对齐（无尺度），失败序列记 0。
-论文只给了提交到官方排行榜的总分（训练集 340.42），没有逐序列数值；逐序列见 per_sequence_all.csv。
+Metric: ETH3D's official AUC = Σ over sequences of max(0, threshold − ATE[cm]), with ATE after SE(3) alignment (no scale); failed sequences count 0.
+The paper gives only the total submitted to the official leaderboard (train 340.42) and no per-sequence values; per-sequence values are in per_sequence_all.csv.
 
-| 范围 | 序列数 | AUC@8cm | AUC@2cm | 论文 AUC（训练集） |
+| Scope | Sequences | AUC@8cm | AUC@2cm | Paper AUC (train) |
 |---|---|---|---|---|
-| 官方脚本列表（evaluate_eth3d.sh） | 55 | 356.14 | 61.36 | 340.42 |
-| 加 6 条暗光序列 | 61 | 356.14 | 61.36 | |
+| Official script list (evaluate_eth3d.sh) | 55 | 356.14 | 61.36 | 340.42 |
+| Plus the 6 dark sequences | 61 | 356.14 | 61.36 | |
 
-说明：论文的排行榜分数由服务器端计算，序列范围和阈值以排行榜为准；这里用同一公式本地复算，只能近似比较。
+Note: the paper's leaderboard score is computed on the server, and the leaderboard defines the sequence set and thresholds. Here the same formula is recomputed locally, so the comparison is approximate.
 
