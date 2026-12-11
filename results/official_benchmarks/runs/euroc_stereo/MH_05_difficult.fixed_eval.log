@@ -1,0 +1,12 @@
+# stamp-fixed evaluation of MH_05_difficult: 2273 cam0 frames, 2273 paired with cam1 and tracked (DROID-SLAM not rerun; same trajectory as MH_05_difficult.log)
+APE w.r.t. translation part (m)
+(with Sim(3) Umeyama alignment)
+
+       max	0.133154
+      mean	0.035709
+    median	0.032317
+       min	0.002352
+      rmse	0.040626
+       sse	3.665664
+       std	0.019374
+

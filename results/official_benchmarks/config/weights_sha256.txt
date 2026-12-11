@@ -1,0 +1,1 @@
+46476ef64cde45a97504910d6f3de2eef7b398ec1c6e4e668815c29076024526  /home/liyun/droidslam_demos/DROID-SLAM/droid.pth

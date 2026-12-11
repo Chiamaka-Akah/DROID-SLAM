@@ -18,7 +18,7 @@ root path where needed. They are kept here so that the team can read exactly how
 |---|---|
 | `scripts/` | build, run, evaluation and figure scripts; file names start with the experiment ID (table below) |
 | `tools/droid_probe/` | read-only recorder for intermediate variables (features, correlation, flow revisions, BA before/after), with unit tests |
-| `configs/` | camera calibration used for TUM fr1 (same values as the official `evaluation_scripts/test_tum.py`) and for NUFR-M3F ISEC cam1 (from the dataset's Kalibr file) |
+| `configs/` | camera calibration used for TUM fr1 (same values as the official `evaluation_scripts/test_tum.py`) and for NUFR-M3F ISEC cam1 (from the dataset's Kalibr file); the cam1 / cam3 stereo rectification used for the NUFR results (`T-026_nufr_isec_cam1_cam3_stereo.json`, from `cv2.stereoRectify`) |
 
 ## Main entry points
 

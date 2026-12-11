@@ -1,0 +1,12 @@
+# stamp-fixed evaluation of V2_03_difficult: 1922 cam0 frames, 1921 paired with cam1 and tracked (DROID-SLAM not rerun; same trajectory as V2_03_difficult.log)
+APE w.r.t. translation part (m)
+(with Sim(3) Umeyama alignment)
+
+       max	0.050172
+      mean	0.013151
+    median	0.012438
+       min	0.000823
+      rmse	0.014705
+       sse	0.408688
+       std	0.006580
+
