@@ -1,0 +1,35 @@
+{
+  "settings": {
+    "fps": 20,
+    "playback_speed": 2.0,
+    "width": 1280,
+    "height": 720,
+    "orbit_s": 4,
+    "sample_step": 6,
+    "max_points": 130000,
+    "renderer_version": 1,
+    "inputs": {
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/nufr_isec_first_floor/stereo/standard/1a459c98b2ac9672/reconstruction.pth": "fa31fa93946d60a76ae57fdc31f2e65f7779380f04d53566aec930598e8fcd75",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/nufr_isec_first_floor/stereo/standard/1a459c98b2ac9672/trajectory.tum": "229f236cacd951d0ed2eb29bda2b2d629500f859ffcdee3989a7616a08fce80e",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/nufr_isec_first_floor/stereo/standard/1a459c98b2ac9672/frames.csv": "a881fa8161437da380f998edb208a8e7b24b0b8fde44fc76133ceb1679d11a65",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/nufr_isec_first_floor/stereo/standard/1a459c98b2ac9672/run.json": "87c659167b59276a2fdae25cafc50b490fe9d0e75784109a3737e83d5f0cd7b5",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/datasets/nufr_isec_first_floor/preparation/monocular_frames.csv": "fdab7cc99d678551c1ab5d5b197e3c891d2d53ef0f647f41dea11a1e9162e087",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/nufr_isec_first_floor/stereo/standard/1a459c98b2ac9672/keyframes.csv": "85562ef966506a8e56396fad9ef1087dcaf65819eae418e48e31c3c346084794"
+    },
+    "shared_window_seconds": [
+      1678809929.0270214,
+      1678810056.5270214
+    ]
+  },
+  "frames": 1356,
+  "duration_seconds": 67.8,
+  "points": 130000,
+  "keyframes": 89,
+  "depth_consistency_filter_used": true,
+  "map_scale": "metres",
+  "files": {
+    "demo.mp4": 18312558,
+    "preview.png": 788930,
+    "map.ply": 1950180
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "settings": {
+    "fps": 20,
+    "playback_speed": 2.0,
+    "width": 1280,
+    "height": 720,
+    "orbit_s": 4,
+    "sample_step": 6,
+    "max_points": 130000,
+    "renderer_version": 1,
+    "inputs": {
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/euroc/stereo/MH_01_easy/ee4f20582392af0c/reconstruction.pth": "98856569635214b20ffca1ccb9af247964d04c2e9954a606f23996bdad9060e5",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/euroc/stereo/MH_01_easy/ee4f20582392af0c/trajectory.tum": "cbd4a905a4a12ce965f8a588ebc356c96a259fe8433425af3443bb6f2bbaeb15",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/euroc/stereo/MH_01_easy/ee4f20582392af0c/frames.csv": "848f2062934a80f93b322b99af60985589114da62d137ab76b334dee40e7fd3e",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/euroc/stereo/MH_01_easy/ee4f20582392af0c/run.json": "ecb497e4a138c21624293358f3ea54ddbc232e381f98a36115bdbe9f19587518",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/datasets/euroc/MH_01_easy/mav0/cam0/data.csv": "62db628a8e6358f43df81e66ddb4597ab40b19a10f3d6cd80cc04d590b5adb12",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/euroc/stereo/MH_01_easy/ee4f20582392af0c/keyframes.csv": "82f8089d47277e3bd5f9880ab0d315cfcbbe938320e9041123ad969ae853fea4"
+    }
+  },
+  "frames": 1922,
+  "duration_seconds": 96.1,
+  "points": 130000,
+  "keyframes": 243,
+  "depth_consistency_filter_used": true,
+  "map_scale": "metres using EuRoC stereo baseline conversion",
+  "files": {
+    "demo.mp4": 21268113,
+    "preview.png": 619266,
+    "map.ply": 1950180
+  }
+}

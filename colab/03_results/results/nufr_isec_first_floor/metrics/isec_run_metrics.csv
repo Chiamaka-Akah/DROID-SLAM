@@ -1,0 +1,5 @@
+run,translation_unit,poses,keyframes,tracking_seconds,recording_seconds,path_length,self_endpoint_gap,self_gap_percent_path,removed_edges_pass1,removed_edges_pass2,reference_status,validated_endpoint_error_m
+monocular/standard,arbitrary,2551,89,214.46331785799998,127.5,17.904851064900228,0.24028400282267828,1.3420050351254749,0,0,endpoint_reference_unavailable,
+monocular/without_endpoint_edges,arbitrary,2551,89,215.707187514,127.5,17.94522310863882,0.20865324206229946,1.1627230310770218,0,0,endpoint_reference_unavailable,
+stereo/standard,m,2551,89,297.49314041599996,127.5,72.60329142856696,0.28956362967820226,0.3988298932192331,0,0,endpoint_reference_unavailable,
+stereo/without_endpoint_edges,m,2551,89,294.39826172799985,127.5,72.60517472533378,0.4272531666981269,0.5884610405724255,12,12,endpoint_reference_unavailable,

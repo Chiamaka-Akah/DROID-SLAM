@@ -1,0 +1,7 @@
+{
+  "completed": {
+    "monocular/standard": "/content/drive/MyDrive/DROID-SLAM-Colab/results/nufr_isec_first_floor/demos/monocular/79ae6ba403025ce4",
+    "stereo/standard": "/content/drive/MyDrive/DROID-SLAM-Colab/results/nufr_isec_first_floor/demos/stereo/2ea27798c189226e"
+  },
+  "failed": {}
+}
