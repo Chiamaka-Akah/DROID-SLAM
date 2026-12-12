@@ -4,9 +4,9 @@ EECE 5554 Robotics Sensing and Navigation final project. This fork reproduces DR
 
 ## TUM reconstruction demo
 
-[![TUM Freiburg 3 Long Office camera footage and 3D reconstruction](colab/03_results/results/tum_rgbd/demos/freiburg3_long_office_household/7dc19f2a1984bcfa/preview.png)](colab/03_results/results/tum_rgbd/demos/freiburg3_long_office_household/7dc19f2a1984bcfa/fr3_long_office_mapping.mp4)
+https://github.com/user-attachments/assets/5628715c-7774-4332-a28f-895e8d13c2df
 
-[Watch the TUM Long Office reconstruction](colab/03_results/results/tum_rgbd/demos/freiburg3_long_office_household/7dc19f2a1984bcfa/fr3_long_office_mapping.mp4)
+[Download the full-quality TUM Long Office video](colab/03_results/results/tum_rgbd/demos/freiburg3_long_office_household/7dc19f2a1984bcfa/fr3_long_office_mapping.mp4?raw=true)
 
 ## Where to start
 
