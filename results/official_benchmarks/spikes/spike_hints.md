@@ -1,8 +1,8 @@
-# 误差尖峰处的图像和运动特征（只是伴随关系，不是因果）
+# Image and motion features at error spikes (co-occurrence only, not cause)
 
-每条序列取局部漂移最高的 3 个尖峰。特征的百分位是相对同一序列自身的分布；若尖峰与特征无关，每一项预期约 10% 的尖峰会被标记。
+For each sequence, the 3 highest local-drift spikes are taken. Feature percentiles are relative to the sequence's own distribution; if spikes were unrelated to a feature, about 10% of spikes would be flagged for each feature.
 
-| 数据集 | 尖峰数 | dark (brightness <= p10) | blurred (sharpness <= p10) | low texture (FAST <= p10) | fast translation (speed >= p90) | fast rotation (ang. speed >= p90) |
+| Dataset | Spikes | dark (brightness <= p10) | blurred (sharpness <= p10) | low texture (FAST <= p10) | fast translation (speed >= p90) | fast rotation (ang. speed >= p90) |
 |---|---|---|---|---|---|---|
 | eth3d | 152 | 13 (9%) | 11 (7%) | 12 (8%) | 19 (12%) | 14 (9%) |
 | eth3d_dark | 17 | 0 (0%) | 0 (0%) | 0 (0%) | 8 (47%) | 2 (12%) |
