@@ -1,0 +1,139 @@
+113 runs
+[1/113] eth3d/cables_2 ok=True match=True
+[2/113] eth3d/ceiling_2 ok=True match=True
+[3/113] eth3d/ceiling_1 ok=True match=True
+[4/113] eth3d/einstein_2 ok=True match=True
+[5/113] eth3d/cables_1 ok=True match=True
+[6/113] eth3d/desk_changing_1 ok=True match=True
+[7/113] eth3d/camera_shake_2 ok=True match=True
+[8/113] eth3d/cables_3 ok=True match=True
+[9/113] eth3d/desk_3 ok=True match=True
+[10/113] eth3d/einstein_1 ok=True match=True
+[11/113] eth3d/camera_shake_3 ok=True match=True
+[12/113] eth3d/einstein_flashlight ok=True match=True
+[13/113] eth3d/camera_shake_1 ok=True match=True
+[14/113] eth3d/einstein_global_light_changes_2 ok=True match=True
+[15/113] eth3d/einstein_global_light_changes_1 ok=True match=True
+[16/113] eth3d/einstein_global_light_changes_3 ok=True match=True
+[17/113] eth3d/mannequin_1 ok=True match=True
+[18/113] eth3d/kidnap_1 ok=True match=True
+[19/113] eth3d/mannequin_3 ok=True match=True
+[20/113] eth3d/large_loop_1 ok=True match=True
+[21/113] eth3d/mannequin_5 ok=True match=True
+[22/113] eth3d/mannequin_4 ok=True match=True
+[23/113] eth3d/plant_1 ok=True match=True
+[24/113] eth3d/mannequin_face_1 ok=True match=True
+[25/113] eth3d/mannequin_7 ok=True match=True
+[26/113] eth3d/mannequin_face_2 ok=True match=True
+[27/113] eth3d/plant_4 ok=True match=True
+[28/113] eth3d/plant_2 ok=True match=True
+[29/113] eth3d/mannequin_face_3 ok=True match=True
+[30/113] eth3d/plant_3 ok=True match=True
+[31/113] eth3d/mannequin_head ok=True match=True
+[32/113] eth3d/motion_1 ok=True match=True
+[33/113] eth3d/planar_3 ok=True match=True
+[34/113] eth3d/planar_2 ok=True match=True
+[35/113] eth3d/plant_5 ok=True match=True
+[36/113] eth3d/plant_scene_1 ok=True match=True
+[37/113] eth3d/plant_scene_3 ok=True match=True
+[38/113] eth3d/sfm_lab_room_2 ok=True match=True
+[39/113] eth3d/sfm_bench ok=True match=True
+[40/113] eth3d/repetitive ok=True match=True
+[41/113] eth3d/reflective_1 ok=True match=True
+[42/113] eth3d/plant_scene_2 ok=True match=True
+[43/113] eth3d/sfm_garden ok=True match=True
+[44/113] eth3d/sfm_lab_room_1 ok=True match=True
+[45/113] eth3d/sofa_1 ok=True match=True
+[46/113] eth3d/sfm_house_loop ok=True match=True
+[47/113] eth3d/sofa_2 ok=True match=True
+[48/113] eth3d/table_3 ok=True match=True
+[49/113] eth3d/sofa_4 ok=True match=True
+[50/113] eth3d/table_4 ok=True match=True
+[51/113] eth3d/sofa_shake ok=True match=True
+[52/113] eth3d/sofa_3 ok=True match=True
+[53/113] eth3d/table_7 ok=True match=True
+[54/113] eth3d_dark/einstein_dark ok=True match=True
+[55/113] eth3d_dark/plant_dark ok=True match=True
+[56/113] eth3d/vicon_light_1 ok=True match=True
+[57/113] euroc_stereo/MH_03_medium ok=True match=True
+[58/113] eth3d_dark/kidnap_dark ok=True match=True
+[59/113] euroc_stereo/MH_02_easy ok=True match=True
+[60/113] euroc_stereo/MH_01_easy ok=True match=True
+[61/113] eth3d_dark/sofa_dark_2 ok=True match=True
+/home/liyun/droidslam_demos/scripts_export/error_spikes.py:80: DeprecationWarning: The numpy.linalg.linalg has been made private and renamed to numpy.linalg._linalg. All public functions exported by it are available from numpy.linalg. Please use numpy.linalg.svd instead.
+  rot, trans, trans_error, s = eb.align(gt_xyz, est_xyz, scale)
+[62/113] eth3d_dark/sofa_dark_1 ok=True match=True
+/home/liyun/droidslam_demos/scripts_export/error_spikes.py:80: DeprecationWarning: The numpy.linalg.linalg has been made private and renamed to numpy.linalg._linalg. All public functions exported by it are available from numpy.linalg. Please use numpy.linalg.svd instead.
+  rot, trans, trans_error, s = eb.align(gt_xyz, est_xyz, scale)
+[63/113] euroc_stereo/MH_04_difficult ok=True match=True
+/home/liyun/droidslam_demos/scripts_export/error_spikes.py:80: DeprecationWarning: The numpy.linalg.linalg has been made private and renamed to numpy.linalg._linalg. All public functions exported by it are available from numpy.linalg. Please use numpy.linalg.svd instead.
+  rot, trans, trans_error, s = eb.align(gt_xyz, est_xyz, scale)
+[64/113] eth3d_dark/sofa_dark_3 ok=True match=True
+/home/liyun/droidslam_demos/scripts_export/error_spikes.py:80: DeprecationWarning: The numpy.linalg.linalg has been made private and renamed to numpy.linalg._linalg. All public functions exported by it are available from numpy.linalg. Please use numpy.linalg.svd instead.
+  rot, trans, trans_error, s = eb.align(gt_xyz, est_xyz, scale)
+[65/113] euroc_stereo/MH_05_difficult ok=True match=True
+/home/liyun/droidslam_demos/scripts_export/error_spikes.py:80: DeprecationWarning: The numpy.linalg.linalg has been made private and renamed to numpy.linalg._linalg. All public functions exported by it are available from numpy.linalg. Please use numpy.linalg.svd instead.
+  rot, trans, trans_error, s = eb.align(gt_xyz, est_xyz, scale)
+[66/113] euroc_stereo/V1_01_easy ok=True match=True
+[67/113] eth3d/vicon_light_2 ok=True match=True
+/home/liyun/droidslam_demos/scripts_export/error_spikes.py:80: DeprecationWarning: The numpy.linalg.linalg has been made private and renamed to numpy.linalg._linalg. All public functions exported by it are available from numpy.linalg. Please use numpy.linalg.svd instead.
+  rot, trans, trans_error, s = eb.align(gt_xyz, est_xyz, scale)
+/home/liyun/droidslam_demos/scripts_export/error_spikes.py:80: DeprecationWarning: The numpy.linalg.linalg has been made private and renamed to numpy.linalg._linalg. All public functions exported by it are available from numpy.linalg. Please use numpy.linalg.svd instead.
+  rot, trans, trans_error, s = eb.align(gt_xyz, est_xyz, scale)
+[68/113] euroc_stereo/V1_02_medium ok=True match=True
+/home/liyun/droidslam_demos/scripts_export/error_spikes.py:80: DeprecationWarning: The numpy.linalg.linalg has been made private and renamed to numpy.linalg._linalg. All public functions exported by it are available from numpy.linalg. Please use numpy.linalg.svd instead.
+  rot, trans, trans_error, s = eb.align(gt_xyz, est_xyz, scale)
+[69/113] euroc_stereo/V1_03_difficult ok=True match=True
+/home/liyun/droidslam_demos/scripts_export/error_spikes.py:80: DeprecationWarning: The numpy.linalg.linalg has been made private and renamed to numpy.linalg._linalg. All public functions exported by it are available from numpy.linalg. Please use numpy.linalg.svd instead.
+  rot, trans, trans_error, s = eb.align(gt_xyz, est_xyz, scale)
+[70/113] euroc_stereo/V2_01_easy ok=True match=True
+/home/liyun/droidslam_demos/scripts_export/error_spikes.py:80: DeprecationWarning: The numpy.linalg.linalg has been made private and renamed to numpy.linalg._linalg. All public functions exported by it are available from numpy.linalg. Please use numpy.linalg.svd instead.
+  rot, trans, trans_error, s = eb.align(gt_xyz, est_xyz, scale)
+[71/113] euroc_stereo/V2_02_medium ok=True match=True
+/home/liyun/droidslam_demos/scripts_export/error_spikes.py:80: DeprecationWarning: The numpy.linalg.linalg has been made private and renamed to numpy.linalg._linalg. All public functions exported by it are available from numpy.linalg. Please use numpy.linalg.svd instead.
+  rot, trans, trans_error, s = eb.align(gt_xyz, est_xyz, scale)
+[72/113] tartan_mono/ME000 ok=True match=True
+[73/113] euroc_stereo/V2_03_difficult ok=True match=True
+/home/liyun/droidslam_demos/scripts_export/error_spikes.py:80: DeprecationWarning: The numpy.linalg.linalg has been made private and renamed to numpy.linalg._linalg. All public functions exported by it are available from numpy.linalg. Please use numpy.linalg.svd instead.
+  rot, trans, trans_error, s = eb.align(gt_xyz, est_xyz, scale)
+[74/113] tartan_mono/ME004 ok=True match=True
+[75/113] tartan_mono/ME002 ok=True match=True
+[76/113] tartan_mono/ME003 ok=True match=True
+[77/113] tartan_mono/ME001 ok=True match=True
+[78/113] tartan_mono/ME005 ok=True match=True
+[79/113] tartan_mono/ME006 ok=True match=True
+[80/113] tartan_mono/MH000 ok=True match=True
+[81/113] tartan_mono/ME007 ok=True match=True
+[82/113] tartan_mono/MH002 ok=True match=True
+[83/113] tartan_mono/MH003 ok=True match=True
+[84/113] tartan_mono/MH005 ok=True match=True
+[85/113] tartan_mono/MH006 ok=True match=True
+[86/113] tartan_mono/MH004 ok=True match=True
+[87/113] tartan_mono/MH001 ok=True match=True
+[88/113] tartan_stereo/SE000 ok=True match=True
+[89/113] tartan_mono/MH007 ok=True match=True
+[90/113] tartan_stereo/SE002 ok=True match=True
+[91/113] tartan_stereo/SE001 ok=True match=True
+[92/113] tartan_stereo/SE003 ok=True match=True
+[93/113] tartan_stereo/SE004 ok=True match=True
+[94/113] tartan_stereo/SE005 ok=True match=True
+[95/113] tartan_stereo/SE006 ok=True match=True
+[96/113] tartan_stereo/SE007 ok=True match=True
+[97/113] tartan_stereo/SH002 ok=True match=True
+[98/113] tartan_stereo/SH001 ok=True match=True
+[99/113] tartan_stereo/SH003 ok=True match=True
+[100/113] tartan_stereo/SH000 ok=True match=True
+[101/113] tartan_stereo/SH005 ok=True match=True
+[102/113] tartan_stereo/SH006 ok=True match=True
+[103/113] tartan_stereo/SH007 ok=True match=True
+[104/113] tartan_stereo/SH004 ok=True match=True
+[105/113] tum/rgbd_dataset_freiburg1_floor ok=True match=True
+[106/113] tum/rgbd_dataset_freiburg1_desk ok=True match=True
+[107/113] tum/rgbd_dataset_freiburg1_room ok=True match=True
+[108/113] tum/rgbd_dataset_freiburg1_teddy ok=True match=True
+[109/113] tum/rgbd_dataset_freiburg1_desk2 ok=True match=True
+[110/113] tum/rgbd_dataset_freiburg1_360 ok=True match=True
+[111/113] tum/rgbd_dataset_freiburg1_plant ok=True match=True
+[112/113] tum/rgbd_dataset_freiburg1_rpy ok=True match=True
+[113/113] tum/rgbd_dataset_freiburg1_xyz ok=True match=True
+done: 113 runs, 0 failed or mismatched

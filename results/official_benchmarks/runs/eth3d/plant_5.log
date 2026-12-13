@@ -1,0 +1,20 @@
+run_official: seed=0 script=evaluation_scripts/test_eth3d.py
+Running evaluation on datasets/ETH3D-SLAM/plant_5
+Namespace(datapath='datasets/ETH3D-SLAM/plant_5', weights='droid.pth', buffer=1024, image_size=[240, 320], disable_vis=True, beta=0.5, filter_thresh=2.0, warmup=8, keyframe_thresh=3.5, frontend_thresh=16.0, frontend_window=20, frontend_radius=2, frontend_nms=1, stereo=False, depth=False, backend_thresh=22.0, backend_radius=2, backend_nms=3, motion_damping=0.5, upsample=False, asynchronous=False, frontend_device='cuda', backend_device='cuda')
+0it [00:00, ?it/s]1it [00:00,  2.37it/s]3it [00:00,  6.76it/s]11it [00:00, 25.71it/s]19it [00:00, 39.28it/s]25it [00:01, 16.16it/s]29it [00:01, 16.28it/s]33it [00:02, 15.14it/s]36it [00:02, 14.88it/s]39it [00:02, 16.11it/s]42it [00:02, 17.93it/s]45it [00:02, 16.86it/s]48it [00:02, 19.03it/s]51it [00:02, 20.82it/s]54it [00:03, 22.55it/s]57it [00:03, 20.32it/s]60it [00:03, 17.46it/s]62it [00:03, 13.78it/s]64it [00:03, 11.83it/s]66it [00:04, 11.22it/s]68it [00:04, 12.53it/s]70it [00:04, 13.03it/s]72it [00:04, 14.32it/s]75it [00:04, 15.57it/s]79it [00:04, 19.53it/s]84it [00:04, 22.99it/s]88it [00:05, 24.08it/s]91it [00:05, 22.47it/s]95it [00:05, 22.92it/s]98it [00:05, 21.21it/s]101it [00:05, 18.81it/s]104it [00:06, 17.46it/s]106it [00:06, 16.00it/s]108it [00:06, 15.72it/s]111it [00:06, 18.57it/s]114it [00:06, 17.34it/s]117it [00:06, 17.32it/s]119it [00:06, 15.21it/s]121it [00:07, 13.87it/s]124it [00:07, 14.80it/s]127it [00:07, 16.89it/s]132it [00:07, 21.19it/s]136it [00:07, 22.35it/s]139it [00:07, 22.25it/s]143it [00:08, 24.60it/s]146it [00:08, 23.42it/s]149it [00:08, 22.34it/s]152it [00:08, 22.40it/s]155it [00:08, 22.04it/s]158it [00:08, 20.73it/s]161it [00:08, 19.98it/s]164it [00:09, 21.78it/s]167it [00:09, 20.96it/s]169it [00:09, 18.12it/s]
+droid.pth
+################################
+################################
+SAVED_TRAJ /home/liyun/droidslam_demos/results/eth3d/plant_5.traj.npy (169, 7)
+#################### Results...
+APE w.r.t. translation part (m)
+(with SE(3) Umeyama alignment)
+
+       max	0.009279
+      mean	0.004737
+    median	0.004734
+       min	0.001844
+      rmse	0.005017
+       sse	0.004253
+       std	0.001650
+

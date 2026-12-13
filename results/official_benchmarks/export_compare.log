@@ -1,0 +1,7 @@
+datasets in summary: ['eth3d', 'eth3d_dark', 'euroc_stereo', 'tartan_mono', 'tartan_stereo', 'tum']
+fail_table columns: ['dataset', 'sequence', 'final_status', 'attempts_rc', 'ate_m', 'gt_path_m', 'ate_over_path']
+paper_compare done
+tum {'n': 9, 'ours_mean': 0.02928888888888889, 'paper_mean': 0.038111111111111116}
+euroc {'n': 11, 'ours_mean': 0.021745454545454544, 'paper_mean': 0.024454545454545455}
+tartan {'n': 8, 'ours_mean': 0.1342375, 'paper_mean': 0.235}
+failures {'n_runs': 113, 'n_fail': 10, 'failed': [('eth3d_dark', 'sofa_dark_2', 20.14), ('eth3d_dark', 'kidnap_dark', 13.44), ('eth3d', 'kidnap_1', 9.37), ('eth3d', 'einstein_global_light_changes_1', 6.38), ('eth3d_dark', 'plant_dark', 6.07), ('eth3d_dark', 'einstein_dark', 5.98), ('eth3d_dark', 'sofa_dark_3', 5.16), ('eth3d', 'einstein_flashlight', 4.56), ('eth3d_dark', 'sofa_dark_1', 4.25), ('eth3d', 'einstein_global_light_changes_3', 2.83)]}

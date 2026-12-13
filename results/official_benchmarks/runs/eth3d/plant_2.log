@@ -1,0 +1,20 @@
+run_official: seed=0 script=evaluation_scripts/test_eth3d.py
+Running evaluation on datasets/ETH3D-SLAM/plant_2
+Namespace(datapath='datasets/ETH3D-SLAM/plant_2', weights='droid.pth', buffer=1024, image_size=[240, 320], disable_vis=True, beta=0.5, filter_thresh=2.0, warmup=8, keyframe_thresh=3.5, frontend_thresh=16.0, frontend_window=20, frontend_radius=2, frontend_nms=1, stereo=False, depth=False, backend_thresh=22.0, backend_radius=2, backend_nms=3, motion_damping=0.5, upsample=False, asynchronous=False, frontend_device='cuda', backend_device='cuda')
+0it [00:00, ?it/s]1it [00:00,  2.34it/s]2it [00:00,  3.94it/s]8it [00:00, 17.45it/s]14it [00:00, 27.84it/s]18it [00:01, 12.61it/s]21it [00:01, 14.31it/s]24it [00:01, 15.46it/s]27it [00:01, 16.87it/s]30it [00:01, 17.89it/s]34it [00:02, 20.47it/s]37it [00:02, 20.63it/s]40it [00:02, 21.49it/s]46it [00:02, 24.74it/s]50it [00:02, 25.59it/s]54it [00:02, 27.43it/s]59it [00:03, 28.77it/s]63it [00:03, 26.42it/s]67it [00:03, 26.69it/s]71it [00:03, 27.25it/s]74it [00:03, 24.89it/s]77it [00:03, 23.45it/s]80it [00:03, 23.39it/s]84it [00:04, 23.76it/s]87it [00:04, 24.02it/s]90it [00:04, 23.21it/s]93it [00:04, 24.63it/s]96it [00:04, 21.84it/s]99it [00:04, 23.42it/s]103it [00:04, 23.59it/s]107it [00:05, 25.54it/s]110it [00:05, 23.91it/s]113it [00:05, 24.53it/s]116it [00:05, 25.45it/s]119it [00:05, 24.84it/s]122it [00:05, 26.10it/s]124it [00:05, 21.92it/s]
+droid.pth
+################################
+################################
+SAVED_TRAJ /home/liyun/droidslam_demos/results/eth3d/plant_2.traj.npy (124, 7)
+#################### Results...
+APE w.r.t. translation part (m)
+(with SE(3) Umeyama alignment)
+
+       max	0.007403
+      mean	0.004505
+    median	0.004509
+       min	0.000895
+      rmse	0.004904
+       sse	0.002982
+       std	0.001938
+

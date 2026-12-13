@@ -1,0 +1,14 @@
+diff --git a/evaluation_scripts/test_euroc.py b/evaluation_scripts/test_euroc.py
+index 8ae1534..fbcd96f 100644
+--- a/evaluation_scripts/test_euroc.py
++++ b/evaluation_scripts/test_euroc.py
+@@ -137,6 +137,9 @@ if __name__ == '__main__':
+     from evo.core.metrics import PoseRelation
+ 
+     images_list = sorted(glob.glob(os.path.join(args.datapath, 'mav0/cam0/data/*.png')))
++    if args.stereo:
++        # image_stream(stereo=True) skips cam0 frames without a cam1 file: stamp only the tracked frames
++        images_list = [x for x in images_list if os.path.isfile(x.replace('cam0', 'cam1'))]
+     tstamps = [float(x.split('/')[-1][:-4]) for x in images_list]
+ 
+     traj_est = PoseTrajectory3D(

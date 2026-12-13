@@ -1,0 +1,12 @@
+# stamp-fixed evaluation of V2_02_medium: 2348 cam0 frames, 2348 paired with cam1 and tracked (DROID-SLAM not rerun; same trajectory as V2_02_medium.log)
+APE w.r.t. translation part (m)
+(with Sim(3) Umeyama alignment)
+
+       max	0.022229
+      mean	0.008558
+    median	0.008082
+       min	0.000491
+      rmse	0.009506
+       sse	0.208649
+       std	0.004138
+

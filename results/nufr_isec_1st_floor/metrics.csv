@@ -1,0 +1,9 @@
+configuration,source_run,sensor,global_ba,start_end_edges,n_keyframes,mono_scale_method,scale,end_error_m,end_error_pct_of_65m,path_length_m,role
+stereo_noloop,T-036,stereo,run,removed,125,,0.997427,0.167886,0.258286,72.291,recommended
+stereo_noba,T-038,stereo,skipped,n/a,125,,0.996354,0.214205,0.329546,,variant
+mono_noloop,T-035,mono,run,removed,127,end_segment,3.7508,1.34609,2.07091,67.2824,main mono
+mono_noloop,T-035,mono,run,removed,127,start_sim3,,1.59945,2.46069,,reference
+mono_noloop_rerun,T-037,mono,run,removed,127,end_segment,3.76325,1.33212,2.04942,,rerun; source of the mono videos
+mono_noloop_rerun,T-037,mono,run,removed,127,start_sim3,,1.60255,2.46545,,reference
+stereo_loop_on,T-026,stereo,run,kept,125,,0.996679,0.0224281,0.0345047,72.2825,contrast only (loop closure on)
+mono_loop_on,T-026,mono,run,kept,127,end_segment,4.03595,0.0351833,0.0541281,71.4311,contrast only (loop closure on)

@@ -1,0 +1,20 @@
+run_official: seed=0 script=evaluation_scripts/test_eth3d.py
+Running evaluation on datasets/ETH3D-SLAM/plant_1
+Namespace(datapath='datasets/ETH3D-SLAM/plant_1', weights='droid.pth', buffer=1024, image_size=[240, 320], disable_vis=True, beta=0.5, filter_thresh=2.0, warmup=8, keyframe_thresh=3.5, frontend_thresh=16.0, frontend_window=20, frontend_radius=2, frontend_nms=1, stereo=False, depth=False, backend_thresh=22.0, backend_radius=2, backend_nms=3, motion_damping=0.5, upsample=False, asynchronous=False, frontend_device='cuda', backend_device='cuda')
+0it [00:00, ?it/s]1it [00:00,  2.40it/s]3it [00:00,  6.83it/s]12it [00:00, 27.91it/s]17it [00:01, 15.68it/s]20it [00:01, 16.95it/s]23it [00:01, 18.63it/s]26it [00:01, 18.98it/s]29it [00:01, 20.13it/s]32it [00:01, 21.68it/s]35it [00:02, 18.42it/s]38it [00:02, 19.94it/s]42it [00:02, 20.38it/s]46it [00:02, 22.62it/s]49it [00:02, 23.78it/s]52it [00:02, 23.30it/s]55it [00:02, 24.03it/s]58it [00:02, 22.48it/s]61it [00:03, 23.24it/s]64it [00:03, 21.14it/s]69it [00:03, 27.13it/s]70it [00:03, 20.14it/s]
+droid.pth
+################################
+################################
+SAVED_TRAJ /home/liyun/droidslam_demos/results/eth3d/plant_1.traj.npy (70, 7)
+#################### Results...
+APE w.r.t. translation part (m)
+(with SE(3) Umeyama alignment)
+
+       max	0.005264
+      mean	0.002007
+    median	0.001762
+       min	0.000329
+      rmse	0.002265
+       sse	0.000359
+       std	0.001050
+

@@ -1,0 +1,11 @@
+{
+ "points": 413140,
+ "keyframes": 29,
+ "resolution": "full",
+ "frames": 487,
+ "associated": 282,
+ "ate_rmse_m": 0.004877657513218845,
+ "align_scale": 1.0,
+ "filter_thresh": 0.005,
+ "filter_count": 3
+}
