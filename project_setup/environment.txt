@@ -1,0 +1,16 @@
+Tested environment - November 25, 2026
+Platform: Google Colab
+OS: Linux x86_64
+Python: 3.13.16
+PyTorch: 2.14.1+cu130
+CUDA Toolkit: 13.0
+GCC: 13.3.0
+GPU: NVIDIA Tesla T4
+Compute capability: 7.5
+
+LieTorch: 0.2
+PyTorch Scatter: 2.1.2
+DROID Backends: 0.0.0
+
+Installation and basic GPU tests passed.
+Full SLAM pipeline validation pending.

@@ -1,0 +1,29 @@
+{
+  "settings": {
+    "fps": 20,
+    "width": 1280,
+    "height": 720,
+    "orbit_s": 4,
+    "sample_step": 6,
+    "max_points": 130000,
+    "renderer_version": 1,
+    "inputs": {
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/tum_rgbd/long_office_demo/freiburg3_long_office_household/92c675976541f80c/reconstruction.pth": "13c9634cd9fb021a700ddb056c4d310c62c7ae8c922dd9a865166ae2050aa9ff",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/tum_rgbd/long_office_demo/freiburg3_long_office_household/92c675976541f80c/trajectory.tum": "d3a2b6f003b6f32d359d1346fc00c75964a4e6629b5f561933eca37f9d831187",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/tum_rgbd/long_office_demo/freiburg3_long_office_household/92c675976541f80c/frames.csv": "bca7bb80f0243c4edaa5b68752be445bd48abe21a6ee7ff888062a523f3becf0",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/tum_rgbd/long_office_demo/freiburg3_long_office_household/92c675976541f80c/run.json": "dbcb181a089b21e467a4fb13b4424b0fdd0331963f09c57d266398bf397c2e33",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/datasets/tum_rgbd/rgbd_dataset_freiburg3_long_office_household/rgb.txt": "9bc53b49d65090bf7fe519123a7c1d0561c53672576d781a81b63088765c15dd"
+    }
+  },
+  "frames": 1824,
+  "duration_seconds": 91.2,
+  "points": 130000,
+  "keyframes": 101,
+  "depth_consistency_filter_used": true,
+  "map_scale": "arbitrary monocular units",
+  "files": {
+    "demo.mp4": 20780244,
+    "preview.png": 661247,
+    "map.ply": 1950180
+  }
+}

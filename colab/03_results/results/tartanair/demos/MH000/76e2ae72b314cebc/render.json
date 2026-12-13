@@ -1,0 +1,31 @@
+{
+  "settings": {
+    "fps": 20,
+    "source_frame_step": 2,
+    "width": 1280,
+    "height": 720,
+    "orbit_s": 4,
+    "sample_step": 6,
+    "max_points": 130000,
+    "renderer_version": 1,
+    "inputs": {
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/tartanair/monocular/MH000/b52dae0f960b0150/reconstruction.pth": "7c48eb50bda29f0acbb316ff10badd0c4ee38e5c7077ed36fed4d81fc91a3157",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/tartanair/monocular/MH000/b52dae0f960b0150/trajectory_eval.txt": "0a059f7c840b1f05ea6f3c7b807fb0cb7c01757c05df2e8c878b9091ae07babc",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/tartanair/monocular/MH000/b52dae0f960b0150/frames.csv": "6a1395d5ff5310bc26c5cca7dc8f6a1f1b1d5c3a4ff70a7f992fcce956086c4e",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/tartanair/monocular/MH000/b52dae0f960b0150/run.json": "5136cbfae8ba76948e1d3c3de0a2098575c5f8503c0e521bcc2aafa939d40b3a",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/tartanair/monocular/MH000/b52dae0f960b0150/trajectory.npy": "c079e664c28ab4cc7b1c8aa418876c0bd27a6e8fc49ff731ded15d2618b44519",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/tartanair/monocular/MH000/b52dae0f960b0150/keyframes.csv": "902cae058338cd3543bf078f7dcee611fc9ed359006b96cd084b30ce9017b0fc"
+    }
+  },
+  "frames": 1247,
+  "duration_seconds": 62.35,
+  "points": 130000,
+  "keyframes": 544,
+  "depth_consistency_filter_used": true,
+  "map_scale": "arbitrary monocular units",
+  "files": {
+    "demo.mp4": 21083750,
+    "preview.png": 585219,
+    "map.ply": 1950180
+  }
+}

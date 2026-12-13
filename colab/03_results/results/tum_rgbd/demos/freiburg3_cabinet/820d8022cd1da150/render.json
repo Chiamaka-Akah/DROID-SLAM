@@ -1,0 +1,29 @@
+{
+  "settings": {
+    "fps": 20,
+    "width": 1280,
+    "height": 720,
+    "orbit_s": 4,
+    "sample_step": 6,
+    "max_points": 130000,
+    "renderer_version": 1,
+    "inputs": {
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/tum_rgbd/cabinet_demo/freiburg3_cabinet/ee5299582747e5e1/reconstruction.pth": "2932476651c576a370e25e9b57e90aa37dd5c6168e61026eeef3b4b7a529288f",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/tum_rgbd/cabinet_demo/freiburg3_cabinet/ee5299582747e5e1/trajectory.tum": "7a03587dcc92f4a3c979d239a25149c08c81be09f16d54beaa16310ebf7318b4",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/tum_rgbd/cabinet_demo/freiburg3_cabinet/ee5299582747e5e1/frames.csv": "f86694f9443003b9fdad6563d9e4c4af5c10fa8842bb99b193962ed507968f0e",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/runs/tum_rgbd/cabinet_demo/freiburg3_cabinet/ee5299582747e5e1/run.json": "f7b61a3dcbf7073cc21462c251ced44fe40615e9e544b03ee5b41b3cb3a87f72",
+      "/content/drive/MyDrive/DROID-SLAM-Colab/datasets/tum_rgbd/rgbd_dataset_freiburg3_cabinet/rgb.txt": "8ea5dd273758eee94334fc1d3d288b013ccf64e06d1d8835e781d482d4d7d9b2"
+    }
+  },
+  "frames": 854,
+  "duration_seconds": 42.7,
+  "points": 130000,
+  "keyframes": 40,
+  "depth_consistency_filter_used": true,
+  "map_scale": "arbitrary monocular units",
+  "files": {
+    "demo.mp4": 7700524,
+    "preview.png": 496731,
+    "map.ply": 1950180
+  }
+}

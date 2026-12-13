@@ -1,0 +1,55 @@
+{
+  "endpoint_accuracy": "pending_validated_reference",
+  "requested": [
+    "monocular/standard",
+    "monocular/without_endpoint_edges",
+    "stereo/standard",
+    "stereo/without_endpoint_edges"
+  ],
+  "evaluated": [
+    "monocular/standard",
+    "monocular/without_endpoint_edges",
+    "stereo/standard",
+    "stereo/without_endpoint_edges"
+  ],
+  "unavailable_or_invalid": {},
+  "reference_status": {
+    "monocular/standard": {
+      "source": "AprilTag detections in the official ISEC camera recording",
+      "per_frame_ground_truth_available": false,
+      "status": "endpoint_reference_unavailable",
+      "window_seconds": 20.0,
+      "stereo_max_corner_reprojection_error_px": 2.0,
+      "pose_max_corner_reprojection_error_px": 2.0,
+      "reason": "No common tag passed the stereo and pose quality checks in both windows."
+    },
+    "monocular/without_endpoint_edges": {
+      "source": "AprilTag detections in the official ISEC camera recording",
+      "per_frame_ground_truth_available": false,
+      "status": "endpoint_reference_unavailable",
+      "window_seconds": 20.0,
+      "stereo_max_corner_reprojection_error_px": 2.0,
+      "pose_max_corner_reprojection_error_px": 2.0,
+      "reason": "No common tag passed the stereo and pose quality checks in both windows."
+    },
+    "stereo/standard": {
+      "source": "AprilTag detections in the official ISEC camera recording",
+      "per_frame_ground_truth_available": false,
+      "status": "endpoint_reference_unavailable",
+      "window_seconds": 20.0,
+      "stereo_max_corner_reprojection_error_px": 2.0,
+      "pose_max_corner_reprojection_error_px": 2.0,
+      "reason": "No common tag passed the stereo and pose quality checks in both windows."
+    },
+    "stereo/without_endpoint_edges": {
+      "source": "AprilTag detections in the official ISEC camera recording",
+      "per_frame_ground_truth_available": false,
+      "status": "endpoint_reference_unavailable",
+      "window_seconds": 20.0,
+      "stereo_max_corner_reprojection_error_px": 2.0,
+      "pose_max_corner_reprojection_error_px": 2.0,
+      "reason": "No common tag passed the stereo and pose quality checks in both windows."
+    }
+  },
+  "comparison_method": "Exact cam1 timestamps; first shared pose; path-length normalization for monocular"
+}

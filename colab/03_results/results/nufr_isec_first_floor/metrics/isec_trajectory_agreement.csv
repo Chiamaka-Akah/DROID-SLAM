@@ -1,0 +1,5 @@
+comparison,first_run,second_run,shared_frames,scale_applied_to_first,rms_between_estimates,endpoints_between_estimates,units
+mono_vs_stereo_standard,monocular/standard,stereo/standard,2551,4.054950871437005,0.3915505538586058,0.7023598619308109,m
+mono_vs_stereo_without_endpoint_edges,monocular/without_endpoint_edges,stereo/without_endpoint_edges,2551,4.045933242835064,0.31133120992159585,0.43043244230807476,m
+monocular_filtered_vs_standard,monocular/without_endpoint_edges,monocular/standard,2551,0.9977502623681979,0.018583504478275916,0.035510545602228535,arbitrary
+stereo_filtered_vs_standard,stereo/without_endpoint_edges,stereo/standard,2551,1.0,0.12064807387441487,0.18446073350158954,m
